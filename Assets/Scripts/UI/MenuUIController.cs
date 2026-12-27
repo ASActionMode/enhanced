@@ -5,12 +5,6 @@ using UnityEngine.UIElements;
 
 namespace Granny2Enhanced.UI
 {
-    /// <summary>
-    /// UI Toolkit controller for Granny 2 Enhanced's Main Menu scene.
-    /// Keeps evolved's layout, sizes, and positions while driving Granny 2 Enhanced's options,
-    /// visuals, 3-page shop, toy capsule, 22 achievements, seed system, and GameJolt panels.
-    /// Auto-bootstraps in Menu.unity and suppresses legacy screen-space uGUI canvases.
-    /// </summary>
     public class MenuUIController : MonoBehaviour
     {
         public static MenuUIController Instance { get; private set; }

@@ -1,10 +1,6 @@
 using UnityEngine;
 using Granny2Enhanced.Input;
 
-/// <summary>
-/// Modular crouch controller for Granny 2 Enhanced (ported from Granny 3 Evolved).
-/// Smoothly adjusts CharacterController height/center and camera pivot with ceiling clearance checks.
-/// </summary>
 public class PlayerCrouch : MonoBehaviour
 {
     [Header("References")]

@@ -65,6 +65,7 @@
     width: 360px;
     margin-left: -180px;
     font-size: 32px;
+    -unity-font-style: bold;
     -unity-text-align: middle-center;
 }
 
@@ -133,8 +134,8 @@
     position: absolute;
     left: 50%;
     bottom: 132px;
-    width: 320px;
-    margin-left: -160px;
+    width: 360px;
+    margin-left: -180px;
     flex-direction: row;
     justify-content: center;
     align-items: center;
@@ -344,7 +345,8 @@
 }
 
 .touch-weapon-label {
-    font-size: 62px;
+    -unity-font-definition: url("project://database/Assets/Resources/fonts & materials/adler.ttf");
+    font-size: 88px;
     color: rgb(255, 255, 255);
     -unity-text-align: middle-center;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.85);
@@ -353,13 +355,14 @@
 .touch-drop-btn {
     left: 50%;
     bottom: 3.6%;
-    width: 320px;
-    margin-left: -160px;
+    width: 360px;
+    margin-left: -180px;
     padding: 0;
 }
 
 .touch-drop-label {
-    font-size: 76px;
+    -unity-font-definition: url("project://database/Assets/Resources/fonts & materials/adler.ttf");
+    font-size: 88px;
     color: rgb(255, 255, 255);
     -unity-text-align: middle-center;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.85);
@@ -442,10 +445,11 @@
 
 .enhanced-manual-overlay {
     position: absolute;
-    left: 2.5%;
-    top: 14%;
+    left: 50%;
+    top: 24px;
     width: 190px;
     height: 120px;
+    margin-left: -95px;
     background-image: url("project://database/Assets/Sprite/HelicopterBild.asset");
     -unity-background-scale-mode: scale-to-fit;
 }
@@ -463,5 +467,6 @@
     border-radius: 10px;
     color: rgb(255, 255, 255);
     font-size: 32px;
+    -unity-font-style: bold;
     -unity-text-align: middle-center;
 }

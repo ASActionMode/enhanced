@@ -28,12 +28,6 @@ public partial class RagdollPL
 		private float _extraDropY;
 		private float _dropVelY;
 
-		/// <summary>
-		/// Plays one of the existing player death/hit legacy AnimationClips (PlayerDie, PlayerDie2,
-		/// PlayerEaten, playerEaten_0, playerElectric, KnockedDown, etc.) on a clean unit-scale
-		/// DeathCamRig aligned to the player's eye position and facing yaw so the clip rolls and
-		/// drops the camera cleanly onto the floor without floating or clipping under it.
-		/// </summary>
 		public void PlayDeathAnimation(AnimationClip clip, bool lockPhysics = true, Vector3? eyeWorldPos = null, Quaternion? eyeWorldYaw = null, float floorY = float.NaN)
 		{
 		    _deathClipOverride = clip;

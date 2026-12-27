@@ -1,10 +1,5 @@
 using UnityEngine;
 
-/// <summary>
-/// Central player interaction state bridge for Granny 2 Enhanced (ported from Granny 3 Evolved).
-/// Aggregates raycast/interaction state so GameHUDController (UI Toolkit) can display accurate
-/// context prompts, reticle highlights, and touch buttons without hardcoded uGUI coupling.
-/// </summary>
 public class PlayerInteraction : MonoBehaviour
 {
     public static PlayerInteraction Instance { get; private set; }

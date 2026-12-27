@@ -12,12 +12,6 @@ using UnityEngine.SceneManagement;
 
 namespace Granny2Enhanced.Input
 {
-    /// <summary>
-    /// Centralized Input System asset manager for Granny 2 Enhanced.
-    /// Owns Resources/Input/GameInputActions and exposes a virtual Gamepad device driven by
-    /// UI Toolkit touch controls so 100% of touch, mouse, keyboard, and gamepad input flows
-    /// through the real New Input System InputActions.
-    /// </summary>
     [DefaultExecutionOrder(-500)]
     public class InputAssetManager : MonoBehaviour
     {
@@ -790,10 +784,6 @@ namespace Granny2Enhanced.Input
             return true;
         }
 
-        /// <summary>
-        /// Guarantees every EventSystem uses InputSystemUIInputModule with valid default actions
-        /// so UI Toolkit buttons receive mouse, touch, and gamepad clicks immediately.
-        /// </summary>
         public void EnsureInputSystemUIModule()
         {
             var eventSystems = FindObjectsByType<EventSystem>(FindObjectsInactive.Include, FindObjectsSortMode.None);

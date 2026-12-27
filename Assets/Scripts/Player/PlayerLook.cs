@@ -2,10 +2,6 @@ using System.Collections;
 using UnityEngine;
 using Granny2Enhanced.Input;
 
-/// <summary>
-/// Modular first-person look and FOV controller for Granny 2 Enhanced (ported from Granny 3 Evolved).
-/// Reads look deltas strictly from InputAssetManager (New Input System + UI Toolkit touch look).
-/// </summary>
 public class PlayerLook : MonoBehaviour
 {
     [Header("References")]

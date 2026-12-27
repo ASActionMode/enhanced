@@ -1,10 +1,6 @@
 using System;
 using UnityEngine;
 
-/// <summary>
-/// Holds restored lightmap metadata extracted from Unity 6000.6.0f1 LightingData.asset files
-/// so Unity 6000.3.29f1 can apply the exact original baked lighting in Editor and Android builds.
-/// </summary>
 public class BakedLightmapData : ScriptableObject
 {
     [Serializable]

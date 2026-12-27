@@ -1,10 +1,6 @@
 using UnityEngine;
 using Granny2Enhanced.Input;
 
-/// <summary>
-/// Modular first-person movement controller for Granny 2 Enhanced (ported from Granny 3 Evolved).
-/// Driven exclusively by InputAssetManager (New Input System + UI Toolkit touch feed).
-/// </summary>
 public class PlayerMovement : MonoBehaviour
 {
     [Header("Core References")]

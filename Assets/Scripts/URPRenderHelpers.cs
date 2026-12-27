@@ -2,9 +2,6 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 
-/// <summary>
-/// Shared runtime helpers for URP shaders, material blend/clipping modes, and SSAO renderer feature toggling.
-/// </summary>
 public static class URPRenderHelpers
 {
 	public static Shader FindLitShader()

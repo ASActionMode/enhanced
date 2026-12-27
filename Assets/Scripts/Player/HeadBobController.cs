@@ -1,9 +1,5 @@
 using UnityEngine;
 
-/// <summary>
-/// Modular head-bob controller for Granny 2 Enhanced (ported from Granny 3 Evolved).
-/// Supports the Limping option and escalating day-based head bob clips.
-/// </summary>
 [RequireComponent(typeof(Animation))]
 public class HeadBobController : MonoBehaviour
 {

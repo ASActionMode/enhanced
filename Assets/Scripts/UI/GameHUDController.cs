@@ -7,11 +7,6 @@ using Granny2Enhanced.Input;
 
 namespace Granny2Enhanced.UI
 {
-    /// <summary>
-    /// Full UI Toolkit controller for Granny 2 Enhanced gameplay HUD, pause menu, keybinds, modals,
-    /// vehicle/hide/task prompts, and mobile multi-touch controls (matching Granny 3 Evolved layout).
-    /// Auto-bootstraps in Scene.unity and suppresses legacy uGUI HUD canvases so only UI Toolkit renders.
-    /// </summary>
     public class GameHUDController : MonoBehaviour
     {
         public static GameHUDController Instance { get; private set; }
@@ -688,21 +683,21 @@ namespace Granny2Enhanced.UI
             }
             if (_touchDropButton != null)
             {
-                float dropWidth = 320f * newScale;
+                float dropWidth = 360f * newScale;
                 _touchDropButton.style.width = dropWidth;
                 _touchDropButton.style.marginLeft = -dropWidth * 0.5f;
             }
             if (_touchDropLabel != null)
-                _touchDropLabel.style.fontSize = 76f * newScale;
+                _touchDropLabel.style.fontSize = 88f * newScale;
             if (_touchWeaponLabel != null)
-                _touchWeaponLabel.style.fontSize = 62f * newScale;
+                _touchWeaponLabel.style.fontSize = 88f * newScale;
         }
 
         private void ApplyCorsivaFont()
         {
-            var corsivaFont = Resources.Load<Font>("UI/Fonts/MTCORSVA");
-            if (corsivaFont == null) return;
-            _corsivaFontAsset = FontAsset.CreateFontAsset(corsivaFont);
+            var adlerFont = Resources.Load<Font>("fonts & materials/adler");
+            if (adlerFont == null) return;
+            _corsivaFontAsset = FontAsset.CreateFontAsset(adlerFont);
             if (_corsivaFontAsset == null) return;
             var def = FontDefinition.FromSDFFont(_corsivaFontAsset);
             if (_touchWeaponLabel != null) _touchWeaponLabel.style.unityFontDefinition = def;

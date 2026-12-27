@@ -7,11 +7,6 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-/// <summary>
-/// Editor utility that converts the extracted Unity 6000.6.0f1 LightingData JSON files
-/// into Unity 6.3 ScriptableObject assets referencing the existing YAML .texture2D lightmaps,
-/// and applies them to the Scene View immediately.
-/// </summary>
 public static class BakedLightmapRestoreTool
 {
     [Serializable]

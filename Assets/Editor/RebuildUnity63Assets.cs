@@ -8,10 +8,6 @@ using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.SceneManagement;
 
-/// <summary>
-/// Regenerates Unity 6000.3.29f1-compatible LightingData.asset and NavMeshData assets
-/// to replace the 6000.6.0f1 assets that fail to load in Unity 6.3 LTS.
-/// </summary>
 public static class RebuildUnity63Assets
 {
     private static readonly string[] AllScenes =

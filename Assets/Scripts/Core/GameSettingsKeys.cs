@@ -1,10 +1,6 @@
 using System;
 using UnityEngine;
 
-/// <summary>
-/// Centralized PlayerPrefs keys and shared runtime settings helpers for Granny 2 Enhanced.
-/// Matches the exact keys read by MainMenu, Paused, EnemyController, AI_Granny, and AI_Grandpa.
-/// </summary>
 public static class GameSettingsKeys
 {
     public const string GameTitle = "Granny 2 Enhanced";

@@ -3,11 +3,6 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 
-/// <summary>
-/// Automatically applies restored Unity 6000.6.0f1 baked lightmaps (textures, mode, ambient SH probe,
-/// and per-renderer lightmapIndex / lightmapScaleOffset) when Scene or EndScene loads in Unity 6.3.
-/// Respects Flashlight mode (which intentionally disables baked lightmaps).
-/// </summary>
 public static class BakedLightmapRestorer
 {
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]

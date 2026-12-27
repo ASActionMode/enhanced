@@ -1,7 +1,7 @@
 /* Reworked Main Menu UI Toolkit Stylesheet - 1920x1080 reference layout (All White Text) */
 
 .menu-root {
-    -unity-font-definition: url("project://database/Assets/Font/UIToolkit/RiccioneFontAsset.asset");
+    -unity-font-definition: url("project://database/Assets/Resources/fonts & materials/adler.ttf");
     color: rgb(255, 255, 255);
     --unity-colors-default-text: rgb(255, 255, 255);
     --unity-colors-default-text-hover: rgb(255, 255, 255);
@@ -76,11 +76,11 @@
     -unity-background-scale-mode: scale-to-fit;
 }
 
-.logo-evolved {
+.menu-root .logo-evolved {
     position: absolute;
     bottom: 24px;
     font-size: 68px;
-    color: rgb(255, 255, 255);
+    color: rgb(255, 255, 0);
     -unity-text-align: middle-center;
 }
 
@@ -92,7 +92,7 @@
     width: 240px;
     height: 100px;
     margin-left: -310px;
-    -unity-font-definition: url("project://database/Assets/Font/UIToolkit/RiccioneFontAsset.asset");
+    -unity-font-definition: url("project://database/Assets/Resources/fonts & materials/adler.ttf");
     font-size: 64px;
     color: rgb(255, 255, 255);
     -unity-text-align: middle-center;
@@ -117,7 +117,7 @@
     width: 240px;
     height: 100px;
     margin-left: 70px;
-    -unity-font-definition: url("project://database/Assets/Font/UIToolkit/RiccioneFontAsset.asset");
+    -unity-font-definition: url("project://database/Assets/Resources/fonts & materials/adler.ttf");
     font-size: 64px;
     color: rgb(255, 255, 255);
     -unity-text-align: middle-center;
@@ -142,6 +142,7 @@
     width: 240px;
     height: 76px;
     font-size: 36px;
+    -unity-font-style: bold;
 }
 
 .achievements-btn {
@@ -151,6 +152,7 @@
     width: 360px;
     height: 76px;
     font-size: 34px;
+    -unity-font-style: bold;
 }
 
 .version-label {
@@ -346,6 +348,17 @@
     width: 260px;
     height: 76px;
     font-size: 36px;
+    -unity-font-style: bold;
+}
+
+#VisualsT,
+#OptionsBackB,
+#VisualsBackB,
+#TipsBackB,
+#ShopBackB,
+#CapsuleBackB,
+#InvBackB {
+    -unity-font-style: bold;
 }
 
 .continue-btn {
@@ -576,6 +589,7 @@
     width: 260px;
     height: 78px;
     font-size: 38px;
+    -unity-font-style: bold;
 }
 
 .ach-grid {
