@@ -168,4 +168,6 @@ Packages/packages-lock.json linguist-generated
 *.skel.bytes            lfs
 
 # Exceptions for .asset files such as lightning pre-baking
-LightingData.asset     binary
+LightingData.asset          binary -eol
+Assets/Scenes/Scene.unity   binary -eol
+Assets/NavMeshData/*.asset  binary -eol
